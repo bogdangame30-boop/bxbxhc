@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Remix: Tamagotchi Multiplayer",
+  "description": "A virtual pet game with local multiplayer trading via QR code.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
